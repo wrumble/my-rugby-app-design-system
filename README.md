@@ -12,7 +12,7 @@ The implementation target is the existing Flutter app at `wrumble/my-rugby-app`.
 - An existing widget under `lib/shared/widgets/` or `lib/features/<feature>/presentation/widgets/`
 - A widget that should be created/refactored as part of this handoff (flagged in `README.md` under "Promotion candidates")
 
-CSS tokens in `colors_and_type.css` are the source of truth for design *values*; Dart files under `lib/core/design/tokens/` are the source of truth for *implementation*. The two are kept in sync via `scripts/sync_tokens.js`.
+DTCG JSON files under `tokens/*.json` are the sole source of truth for design *values* (built into `dist/` via `npm run build`; see `TOKENS.md`). `colors_and_type.css` is a legacy CSS compatibility mirror maintained during consumer migration, and Dart files under `lib/core/design/tokens/` hold the Flutter *implementation*.
 
 ## Fidelity
 
@@ -24,7 +24,8 @@ CSS tokens in `colors_and_type.css` are the source of truth for design *values*;
 |---|---|
 | `README.md` | This file — handoff overview |
 | `DESIGN_SYSTEM.md` | Full design system reference (copied from project root README) |
-| `colors_and_type.css` | Canonical design tokens — colors, type, spacing, radius, animation |
+| `tokens/*.json` | Sole source of truth (DTCG JSON), built into `dist/` via `npm run build` |
+| `colors_and_type.css` | Legacy CSS compatibility mirror (synced from `tokens/*.json`) |
 | `previews/` | 35 HTML preview cards covering every component, color palette, and pattern |
 | `previews/_index.html` | Navigable index linking every preview |
 | `IMPLEMENTATION_TASKS.md` | Concrete first tasks for Claude Code, ranked by priority |

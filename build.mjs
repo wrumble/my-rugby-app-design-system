@@ -229,6 +229,35 @@ function formatCss({ dictionary }) {
   }
   const block = (selector, lines, indent = '') =>
     `${indent}${selector} {\n${lines.map((l) => indent + l).join('\n')}\n${indent}}`;
+
+  // Guard against dangling Tailwind v4 aliases: every themed alias emitted in
+  // tailwindEntries must be defined in the default mode of its axis.
+  const defaultAliasNames = new Set(
+    [...aliases.light, ...aliases.comfortable].map((l) => l.trim().split(':')[0]),
+  );
+  for (const t of dictionary.allTokens) {
+    if (modeIndex(t.path) >= 0) {
+      const alias = cssVar(withoutMode(t.path));
+      if (!defaultAliasNames.has(alias)) {
+        fail(`default mode is missing alias ${alias} (defined in another mode by ${t.path.join('.')})`);
+      }
+    }
+  }
+
+  // Zero animation/transition durations under prefers-reduced-motion while
+  // preserving display timer durations (hold, hold-potm, countdown) and the
+  // explicit reduced-fade token.
+  const reducedMotionExclude = new Set([
+    '--ds-motion-fan-zone-duration-hold',
+    '--ds-motion-fan-zone-duration-hold-potm',
+    '--ds-motion-fan-zone-duration-countdown',
+    '--ds-motion-fan-zone-duration-reduced-fade',
+  ]);
+  const reducedMotionLines = dictionary.allTokens
+    .filter((t) => typ(t) === 'duration' && !reducedMotionExclude.has(cssVar(t.path)))
+    .filter((t) => cssValue(t) !== '0ms')
+    .map((t) => `  ${cssVar(t.path)}: 0ms;`);
+
   return [
     cssHeader,
     '',
@@ -251,6 +280,17 @@ function formatCss({ dictionary }) {
     block(':root,\n[data-density="comfortable"]', aliases.comfortable),
     '',
     block('[data-density="compact"]', aliases.compact),
+    '',
+    '/* Respect OS reduced-motion preference (WCAG 2.3.3). */',
+    '@media (prefers-reduced-motion: reduce) {',
+    block(':root', reducedMotionLines, '  '),
+    '  *, *::before, *::after {',
+    '    animation-duration: 0.01ms !important;',
+    '    animation-iteration-count: 1 !important;',
+    '    transition-duration: 0.01ms !important;',
+    '    scroll-behavior: auto !important;',
+    '  }',
+    '}',
     '',
   ].join('\n');
 }
@@ -482,11 +522,11 @@ async function build(outDir) {
     fail(`contrast check failed:\n  ${contrast.problems.join('\n  ')}`);
   }
 
-  const files = {};
+  const files = [];
   for (const f of [...activeOutputs().map((o) => o.destination), 'contrast-report.json'].sort()) {
     const p = join(outDir, f);
     if (!existsSync(p)) fail(`expected output was not written: ${f}`);
-    files[f] = sha256(readFileSync(p));
+    files.push({ path: f, sha256: sha256(readFileSync(p)) });
   }
   writeFileSync(
     join(outDir, 'manifest.json'),

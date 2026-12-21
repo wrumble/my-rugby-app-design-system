@@ -1,11 +1,11 @@
 {
   "font": {
-    "$description": "Typography. Source: lib/core/design/tokens/app_typography.dart. Line heights and the two generic letter spacings are web-only values carried from colors_and_type.css.",
+    "$description": "Typography. Source: tokens/font.json (DTCG SSoT), originally mirrored from lib/core/design/tokens/app_typography.dart. Fallbacks include Noto Sans scripts for RWC 2027 (Georgian, CJK, Arabic/RTL). Dart/Swift emitters use index 0 only.",
     "family": {
       "$type": "fontFamily",
-      "display": { "$value": ["Bebas Neue", "Impact", "Arial Narrow", "sans-serif"] },
-      "body": { "$value": ["DM Sans", "Helvetica Neue", "Arial", "sans-serif"] },
-      "mono": { "$value": ["DM Mono", "Courier New", "monospace"] }
+      "display": { "$value": ["Bebas Neue", "Impact", "Arial Narrow", "Noto Sans Georgian", "Noto Sans JP", "Noto Sans KR", "Noto Sans SC", "Noto Sans TC", "Noto Sans Arabic", "sans-serif"] },
+      "body": { "$value": ["DM Sans", "Helvetica Neue", "Arial", "Noto Sans", "Noto Sans Georgian", "Noto Sans JP", "Noto Sans KR", "Noto Sans SC", "Noto Sans TC", "Noto Sans Arabic", "sans-serif"] },
+      "mono": { "$value": ["DM Mono", "Courier New", "Noto Sans Mono", "monospace"] }
     },
     "size": {
       "$type": "dimension",

@@ -21,7 +21,12 @@
     { "fg": "color.chrome.dark.text1", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "body text" },
     { "fg": "color.chrome.dark.text2", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "secondary text" },
     { "fg": "color.chrome.dark.text3", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "tertiary text", "knownFailure": true },
+    { "fg": "color.chrome.light.text1", "bg": "color.chrome.light.bg", "min": 4.5, "use": "body text" },
     { "fg": "color.chrome.light.text2", "bg": "color.chrome.light.bg", "min": 4.5, "use": "secondary text" },
+    { "fg": "color.chrome.light.text3", "bg": "color.chrome.light.bg", "min": 4.5, "use": "tertiary text" },
+    { "fg": "color.chrome.light.text1", "bg": "color.chrome.light.surface", "min": 4.5, "use": "body text" },
+    { "fg": "color.chrome.light.text2", "bg": "color.chrome.light.surface", "min": 4.5, "use": "secondary text" },
+    { "fg": "color.chrome.light.text3", "bg": "color.chrome.light.surface", "min": 4.5, "use": "tertiary text" },
 
     { "fg": "color.status.onLive", "bg": "color.status.live", "min": 4.5, "use": "badge label" },
     { "fg": "color.status.onSuccess", "bg": "color.status.success", "min": 4.5, "use": "badge label" },
@@ -43,6 +48,23 @@
 
     { "fg": "color.focus.ring", "bg": "color.navy.light.surface", "min": 3, "use": "focus ring on white", "knownFailure": true },
     { "fg": "color.focus.ring", "bg": "color.navy.dark.bg", "min": 3, "use": "focus ring on navy" },
-    { "fg": "color.focus.ring", "bg": "color.chrome.dark.bg", "min": 3, "use": "focus ring on dark chrome" }
+    { "fg": "color.focus.ring", "bg": "color.chrome.dark.bg", "min": 3, "use": "focus ring on dark chrome" },
+
+    { "fg": "color.fanZone.hc.voteStreamHome", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC home vote stream on black" },
+    { "fg": "color.fanZone.hc.voteStreamAway", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC away vote stream on black" },
+    { "fg": "color.fanZone.hc.winnerFill", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC winner fill on black" },
+    { "fg": "color.fanZone.hc.cardYellow", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC yellow card on black" },
+    { "fg": "color.fanZone.hc.cardRed", "bg": "color.fanZone.hc.surfaceRaised", "min": 4.5, "use": "HC red card on black" },
+    { "fg": "color.fanZone.hc.cardNone", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC neutral card on black" },
+    { "fg": "color.fanZone.hc.focus", "bg": "color.fanZone.hc.surfaceRaised", "min": 7, "use": "HC focus ring on black" },
+
+    { "fg": "tv.color.textPrimary", "bg": "tv.color.bg", "min": 4.5, "use": "TV primary text on bg" },
+    { "fg": "tv.color.textMuted", "bg": "tv.color.bg", "min": 4.5, "use": "TV muted text on bg" },
+    { "fg": "tv.color.live", "bg": "tv.color.bg", "min": 4.5, "use": "TV live label on bg" },
+    { "fg": "tv.color.success", "bg": "tv.color.bg", "min": 4.5, "use": "TV success label on bg" },
+    { "fg": "tv.color.warning", "bg": "tv.color.bg", "min": 4.5, "use": "TV warning label on bg" },
+    { "fg": "tv.color.accent", "bg": "tv.color.bg", "min": 4.5, "use": "TV accent on bg" },
+    { "fg": "tv.color.textPrimary", "bg": "tv.color.navySurface", "min": 4.5, "use": "TV primary text on navy surface" },
+    { "fg": "tv.color.textMuted", "bg": "tv.color.navySurface", "min": 4.5, "use": "TV muted text on navy surface" }
   ]
 }

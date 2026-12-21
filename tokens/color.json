@@ -40,7 +40,7 @@
       "$description": "Universal-contrast grey, 3:1 on both #FFFFFF and #121212."
     },
     "chrome": {
-      "$description": "Neutral chrome that drives ThemeData (scaffold, cards, nav). Source: lib/app/theme/app_colors.dart + app_theme.dart. Light mode is partial on purpose: the app derives the rest from Material ColorScheme.fromSeed.",
+      "$description": "Neutral chrome that drives ThemeData (scaffold, cards, nav). Source: lib/app/theme/app_colors.dart + app_theme.dart. Complete in both dark and light modes so no Tailwind v4 alias is undefined.",
       "dark": {
         "bg": { "$value": "#080808" },
         "surface": { "$value": "#111111" },
@@ -52,7 +52,12 @@
       },
       "light": {
         "bg": { "$value": "{color.neutral.95}" },
-        "text2": { "$value": "{color.neutral.30}" }
+        "surface": { "$value": "{color.neutral.100}" },
+        "surfaceElevated": { "$value": "#E8E8EC" },
+        "border": { "$value": "#D0D0D6" },
+        "text1": { "$value": "{color.neutral.10}" },
+        "text2": { "$value": "{color.neutral.30}" },
+        "text3": { "$value": "#666666" }
       }
     },
     "navy": {
@@ -173,8 +178,8 @@
         "hairline": { "$value": "{color.navy.light.border}" }
       },
       "hc": {
-        "voteStreamHome": { "$value": "#FFFFFF" },
-        "voteStreamAway": { "$value": "#FFFFFF" },
+        "voteStreamHome": { "$value": "#5BC0FF", "$description": "High-contrast cyan-blue (distinct from away amber; colourblind-safe)." },
+        "voteStreamAway": { "$value": "#FFAB40", "$description": "High-contrast amber-orange (distinct from home cyan-blue; colourblind-safe)." },
         "leadingHalo": { "$value": "#FFFFFF66" },
         "desaturate": { "$value": "#88888866" },
         "winnerFill": { "$value": "#00C853" },

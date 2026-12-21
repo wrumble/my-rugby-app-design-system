@@ -32,14 +32,14 @@ footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #1E1E1E; fon
 
 <div class="eyebrow">Developer Handoff</div>
 <h1>MY RUGBY APP — DESIGN SYSTEM</h1>
-<p class="lead">Complete design reference for <code style="font-family:'DM Mono',monospace;color:#C8A44A;">wrumble/my-rugby-app</code>. CSS tokens mirror Dart sources in <code style="font-family:'DM Mono',monospace;color:#C8A44A;">lib/core/design/tokens/</code>; preview cards document every shared widget, color palette, and Match Hub component.</p>
+<p class="lead">Complete design reference for <code style="font-family:'DM Mono',monospace;color:#C8A44A;">wrumble/my-rugby-app</code>. <code style="font-family:'DM Mono',monospace;color:#C8A44A;">tokens/*.json</code> (DTCG) is the sole source of truth for design values; preview cards document every shared widget, color palette, and Match Hub component.</p>
 
 <div class="docs">
   <a class="doc" href="README.md"><div class="label">Start here</div><h3>README.md</h3><p>Handoff overview, fidelity, file map, conventions to enforce.</p></a>
   <a class="doc" href="IMPLEMENTATION_TASKS.md"><div class="label">First PRs</div><h3>IMPLEMENTATION_TASKS.md</h3><p>Six concrete tasks ranked for a clean PR sequence — start here when you're ready to write code.</p></a>
   <a class="doc" href="DESIGN_SYSTEM.md"><div class="label">Reference</div><h3>DESIGN_SYSTEM.md</h3><p>Full design system documentation — every widget, token, pattern.</p></a>
   <a class="doc" href="GIT_SETUP.md"><div class="label">Hosting</div><h3>GIT_SETUP.md</h3><p>How to commit this design system to GitHub. Recommended: monorepo under <code>design/</code>.</p></a>
-  <a class="doc" href="colors_and_type.css" style="grid-column: 1 / -1;"><div class="label">Source of truth</div><h3>colors_and_type.css</h3><p>Canonical CSS tokens — colors (brand, semantic, Match Hub dark + light), typography, spacing, radius, animation. Keep in sync with Dart tokens.</p></a>
+  <a class="doc" href="TOKENS.md" style="grid-column: 1 / -1;"><div class="label">Source of truth</div><h3>tokens/*.json &amp; TOKENS.md</h3><p>Canonical DTCG tokens — colors (brand, semantic, Match Hub dark + light, Fan Zone HC), typography (with RWC 2027 Noto fallbacks), spacing, radius, motion. Built into <code>dist/</code> via <code>npm run build</code>; <code>colors_and_type.css</code> is a legacy compatibility mirror.</p></a>
 </div>
 
 <h2>Colors</h2>
