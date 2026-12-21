@@ -1,8 +1,8 @@
 /*
  * GENERATED FILE - DO NOT EDIT.
  * Source: my-rugby-app-design-system tokens/*.json (DTCG), built by Style Dictionary.
- * Token set version: 1.0.0
- * Source sha256: c35bc0c86238ed33806bb53dce541deca7e77f3b85c764be14117bbbaefdf759
+ * Token set version: 1.1.0
+ * Source sha256: abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e
  * To change a token: edit tokens/*.json, run `npm run build`, commit dist/.
  */
 
@@ -32,9 +32,14 @@
   --ds-color-chrome-dark-border: #2A2A2A;
   --ds-color-chrome-dark-text1: #F0F0F0;
   --ds-color-chrome-dark-text2: #888888;
-  --ds-color-chrome-dark-text3: #444444;
+  --ds-color-chrome-dark-text3: #7E7E7E;
   --ds-color-chrome-light-bg: #F5F5F5;
+  --ds-color-chrome-light-surface: #FFFFFF;
+  --ds-color-chrome-light-surface-elevated: #E8E8EC;
+  --ds-color-chrome-light-border: #D0D0D6;
+  --ds-color-chrome-light-text1: #1A1A1A;
   --ds-color-chrome-light-text2: #4D4D4D;
+  --ds-color-chrome-light-text3: #666666;
   --ds-color-navy-dark-bg: #0D0D1A;
   --ds-color-navy-dark-surface: #1A1A2E;
   --ds-color-navy-dark-surface-elevated: #2A2A44;
@@ -121,8 +126,8 @@
   --ds-color-fan-zone-light-row-highlight: #1976D233;
   --ds-color-fan-zone-light-surface-raised: #E8E8EC;
   --ds-color-fan-zone-light-hairline: #D0D0D6;
-  --ds-color-fan-zone-hc-vote-stream-home: #FFFFFF;
-  --ds-color-fan-zone-hc-vote-stream-away: #FFFFFF;
+  --ds-color-fan-zone-hc-vote-stream-home: #5BC0FF;
+  --ds-color-fan-zone-hc-vote-stream-away: #FFAB40;
   --ds-color-fan-zone-hc-leading-halo: #FFFFFF66;
   --ds-color-fan-zone-hc-desaturate: #88888866;
   --ds-color-fan-zone-hc-winner-fill: #00C853;
@@ -173,9 +178,9 @@
   --ds-size-fine-scrub-strip-height: 64px;
   --ds-size-fine-scrub-cancel-distance: 60px;
   --ds-size-fine-scrub-hold-slop: 24px;
-  --ds-font-family-display: 'Bebas Neue', 'Impact', 'Arial Narrow', sans-serif;
-  --ds-font-family-body: 'DM Sans', 'Helvetica Neue', 'Arial', sans-serif;
-  --ds-font-family-mono: 'DM Mono', 'Courier New', monospace;
+  --ds-font-family-display: 'Bebas Neue', 'Impact', 'Arial Narrow', 'Noto Sans Georgian', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans TC', 'Noto Sans Arabic', sans-serif;
+  --ds-font-family-body: 'DM Sans', 'Helvetica Neue', 'Arial', 'Noto Sans', 'Noto Sans Georgian', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans TC', 'Noto Sans Arabic', sans-serif;
+  --ds-font-family-mono: 'DM Mono', 'Courier New', 'Noto Sans Mono', monospace;
   --ds-font-size-xs: 11px;
   --ds-font-size-sm: 12px;
   --ds-font-size-card-title: 13px;
@@ -295,7 +300,12 @@
 :root,
 [data-theme="light"] {
   --ds-color-chrome-bg: var(--ds-color-chrome-light-bg);
+  --ds-color-chrome-surface: var(--ds-color-chrome-light-surface);
+  --ds-color-chrome-surface-elevated: var(--ds-color-chrome-light-surface-elevated);
+  --ds-color-chrome-border: var(--ds-color-chrome-light-border);
+  --ds-color-chrome-text1: var(--ds-color-chrome-light-text1);
   --ds-color-chrome-text2: var(--ds-color-chrome-light-text2);
+  --ds-color-chrome-text3: var(--ds-color-chrome-light-text3);
   --ds-color-navy-bg: var(--ds-color-navy-light-bg);
   --ds-color-navy-surface: var(--ds-color-navy-light-surface);
   --ds-color-navy-surface-elevated: var(--ds-color-navy-light-surface-elevated);
@@ -440,4 +450,28 @@
   --ds-density-cell-padding-y: var(--ds-density-compact-cell-padding-y);
   --ds-density-gap: var(--ds-density-compact-gap);
   --ds-density-font-size: var(--ds-density-compact-font-size);
+}
+
+/* Respect OS reduced-motion preference (WCAG 2.3.3). */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --ds-motion-duration-fast: 0ms;
+    --ds-motion-duration-medium: 0ms;
+    --ds-motion-duration-slow: 0ms;
+    --ds-motion-duration-entrance: 0ms;
+    --ds-motion-duration-bottom-sheet-transition: 0ms;
+    --ds-motion-fan-zone-duration-pulse: 0ms;
+    --ds-motion-fan-zone-duration-bar: 0ms;
+    --ds-motion-fan-zone-duration-reveal: 0ms;
+    --ds-motion-fan-zone-duration-confetti: 0ms;
+    --ds-motion-fan-zone-duration-flash: 0ms;
+    --ds-motion-fan-zone-duration-slide-top: 0ms;
+    --ds-motion-fan-zone-duration-highlight: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

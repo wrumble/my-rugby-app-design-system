@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "sourceSha256": "c35bc0c86238ed33806bb53dce541deca7e77f3b85c764be14117bbbaefdf759",
+  "version": "1.1.0",
+  "sourceSha256": "abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e",
   "pairs": [
     {
       "fg": "color.navy.dark.text1",
@@ -159,13 +159,13 @@
     {
       "fg": "color.chrome.dark.text3",
       "bg": "color.chrome.dark.bg",
-      "fgValue": "#444444",
+      "fgValue": "#7E7E7E",
       "bgValue": "#080808",
       "use": "tertiary text",
       "min": 4.5,
-      "ratio": 2.05,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.93,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.chrome.dark.text1",
@@ -192,13 +192,24 @@
     {
       "fg": "color.chrome.dark.text3",
       "bg": "color.chrome.dark.surface",
-      "fgValue": "#444444",
+      "fgValue": "#7E7E7E",
       "bgValue": "#111111",
       "use": "tertiary text",
       "min": 4.5,
-      "ratio": 1.93,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.65,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.chrome.light.text1",
+      "bg": "color.chrome.light.bg",
+      "fgValue": "#1A1A1A",
+      "bgValue": "#F5F5F5",
+      "use": "body text",
+      "min": 4.5,
+      "ratio": 15.96,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.chrome.light.text2",
@@ -208,6 +219,50 @@
       "use": "secondary text",
       "min": 4.5,
       "ratio": 7.75,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.chrome.light.text3",
+      "bg": "color.chrome.light.bg",
+      "fgValue": "#666666",
+      "bgValue": "#F5F5F5",
+      "use": "tertiary text",
+      "min": 4.5,
+      "ratio": 5.26,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.chrome.light.text1",
+      "bg": "color.chrome.light.surface",
+      "fgValue": "#1A1A1A",
+      "bgValue": "#FFFFFF",
+      "use": "body text",
+      "min": 4.5,
+      "ratio": 17.4,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.chrome.light.text2",
+      "bg": "color.chrome.light.surface",
+      "fgValue": "#4D4D4D",
+      "bgValue": "#FFFFFF",
+      "use": "secondary text",
+      "min": 4.5,
+      "ratio": 8.45,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.chrome.light.text3",
+      "bg": "color.chrome.light.surface",
+      "fgValue": "#666666",
+      "bgValue": "#FFFFFF",
+      "use": "tertiary text",
+      "min": 4.5,
+      "ratio": 5.74,
       "pass": true,
       "knownFailure": false
     },
@@ -417,6 +472,171 @@
       "use": "focus ring on dark chrome",
       "min": 3,
       "ratio": 7.48,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.voteStreamHome",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#5BC0FF",
+      "bgValue": "#000000",
+      "use": "HC home vote stream on black",
+      "min": 7,
+      "ratio": 10.42,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.voteStreamAway",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#FFAB40",
+      "bgValue": "#000000",
+      "use": "HC away vote stream on black",
+      "min": 7,
+      "ratio": 11.15,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.winnerFill",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#00C853",
+      "bgValue": "#000000",
+      "use": "HC winner fill on black",
+      "min": 7,
+      "ratio": 9.38,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.cardYellow",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#FFD600",
+      "bgValue": "#000000",
+      "use": "HC yellow card on black",
+      "min": 7,
+      "ratio": 14.87,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.cardRed",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#FF1744",
+      "bgValue": "#000000",
+      "use": "HC red card on black",
+      "min": 4.5,
+      "ratio": 5.45,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.cardNone",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#EEEEEE",
+      "bgValue": "#000000",
+      "use": "HC neutral card on black",
+      "min": 7,
+      "ratio": 18.09,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.fanZone.hc.focus",
+      "bg": "color.fanZone.hc.surfaceRaised",
+      "fgValue": "#FFFFFF",
+      "bgValue": "#000000",
+      "use": "HC focus ring on black",
+      "min": 7,
+      "ratio": 21,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.textPrimary",
+      "bg": "tv.color.bg",
+      "fgValue": "#F2F2F2",
+      "bgValue": "#080808",
+      "use": "TV primary text on bg",
+      "min": 4.5,
+      "ratio": 17.88,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.textMuted",
+      "bg": "tv.color.bg",
+      "fgValue": "#8A8A8A",
+      "bgValue": "#080808",
+      "use": "TV muted text on bg",
+      "min": 4.5,
+      "ratio": 5.8,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.live",
+      "bg": "tv.color.bg",
+      "fgValue": "#FF6B78",
+      "bgValue": "#080808",
+      "use": "TV live label on bg",
+      "min": 4.5,
+      "ratio": 7.27,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.success",
+      "bg": "tv.color.bg",
+      "fgValue": "#4CAF50",
+      "bgValue": "#080808",
+      "use": "TV success label on bg",
+      "min": 4.5,
+      "ratio": 7.2,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.warning",
+      "bg": "tv.color.bg",
+      "fgValue": "#E07B00",
+      "bgValue": "#080808",
+      "use": "TV warning label on bg",
+      "min": 4.5,
+      "ratio": 6.67,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.accent",
+      "bg": "tv.color.bg",
+      "fgValue": "#4A7FD4",
+      "bgValue": "#080808",
+      "use": "TV accent on bg",
+      "min": 4.5,
+      "ratio": 5.03,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.textPrimary",
+      "bg": "tv.color.navySurface",
+      "fgValue": "#F2F2F2",
+      "bgValue": "#1A1A2E",
+      "use": "TV primary text on navy surface",
+      "min": 4.5,
+      "ratio": 15.23,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "tv.color.textMuted",
+      "bg": "tv.color.navySurface",
+      "fgValue": "#8A8A8A",
+      "bgValue": "#1A1A2E",
+      "use": "TV muted text on navy surface",
+      "min": 4.5,
+      "ratio": 4.94,
       "pass": true,
       "knownFailure": false
     }

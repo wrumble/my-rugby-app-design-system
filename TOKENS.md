@@ -1,8 +1,6 @@
 # Design tokens: single source
 
-`tokens/*.json` holds the design tokens in the W3C Design Tokens (DTCG) format. Style Dictionary builds them into one output per consumer under `dist/`. The values are the app's staging truth: every token was read from `my-rugby-app` at `develop`, not from `colors_and_type.css`.
-
-This is slice 1. No consumer reads `dist/` yet, and `colors_and_type.css` and the previews are unchanged. The rollout order is in the estate master plan amendment (`afk-board/MASTER-PLAN-AMENDMENT-PROPOSED-2026-11-11-DESIGN-SYSTEM.md`).
+`tokens/*.json` holds the design tokens in the W3C Design Tokens (DTCG) format and is the **sole source of truth** for design values in the My Rugby App estate. Style Dictionary builds them into one output per consumer under `dist/`. `colors_and_type.css` is a legacy compatibility mirror maintained until every consumer switches to `dist/`.
 
 ## Commands
 
@@ -54,9 +52,10 @@ A token that varies by mode carries one mode segment in its path. There are two 
 
 `density.comfortable` is the app's touch sizing (44px targets). `density.compact` is new in this change and proposed, not app truth: 32px controls and rows for pointer-driven surfaces such as admin. It is below the 44px touch target, so it must not be used on touch UIs.
 
-Three gaps are deliberate, because the app has no token there today:
+`color.chrome.light` and `color.navy.light` are both complete so Tailwind v4 emits zero dangling aliases in the default light theme (enforced by `build.mjs`).
 
-- `color.chrome.light` has only `bg` and `text2`. The app derives the rest of its light chrome from Material `ColorScheme.fromSeed`. `color.navy` is complete in both modes.
+Two gaps remain deliberate, because the app has no token there today:
+
 - Only `color.fanZone` has an `hc` set. The app computes its other high-contrast colours at runtime.
 - There is no team-accent token. The accent is set at runtime from CMS team config.
 
@@ -70,7 +69,7 @@ Three gaps are deliberate, because the app has no token there today:
 | `swift/DesignTokens.generated.swift` (held, see below) | tvOS | `enum DSTokens`, the `tv.*` subset only |
 | `dist/json/tokens.json` | drift gates | flat map of resolved values |
 | `dist/contrast-report.json` | reviewers, admin parity work | WCAG ratio, minimum and pass or fail for every pair |
-| `dist/manifest.json` | drift gates | version, source hash, sha256 of each output |
+| `dist/manifest.json` | drift gates | version, source hash, `files: [{ path, sha256 }]` of each output |
 
 Admin wiring (Tailwind v4):
 
