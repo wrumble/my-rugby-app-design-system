@@ -140,6 +140,20 @@
   --tv-accent:       #4A7FD4;
 
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   * LEGACY FLUTTER COMPATIBILITY (preserves rugby-ci design-drift until Wave 2/3)
+   * Values formerly in the removed first :root block still referenced by
+   * my-rugby-app/lib/core/design/tokens/generated/app_colors.g.dart.
+   * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+  --legacy-flutter-surface-1:  #0F0F0F;
+  --legacy-flutter-surface-2:  #161616;
+  --legacy-flutter-border:     #1E1E1E;
+  --legacy-flutter-text-3:     #5A5A5A;
+  --legacy-flutter-hc-surface: #0A0A0A;
+  --legacy-flutter-hc-border:  #444444;
+  --legacy-flutter-hc-text-2:  #DDDDDD;
+  --legacy-flutter-hc-text-3:  #AAAAAA;
+
+  /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * LEGACY ALIASES
    * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
   --color-bg-dark:             var(--bg);

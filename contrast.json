@@ -17,10 +17,10 @@
 
     { "fg": "color.chrome.dark.text1", "bg": "color.chrome.dark.bg", "min": 4.5, "use": "body text" },
     { "fg": "color.chrome.dark.text2", "bg": "color.chrome.dark.bg", "min": 4.5, "use": "secondary text" },
-    { "fg": "color.chrome.dark.text3", "bg": "color.chrome.dark.bg", "min": 4.5, "use": "tertiary text", "knownFailure": true },
+    { "fg": "color.chrome.dark.text3", "bg": "color.chrome.dark.bg", "min": 4.5, "use": "tertiary text" },
     { "fg": "color.chrome.dark.text1", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "body text" },
     { "fg": "color.chrome.dark.text2", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "secondary text" },
-    { "fg": "color.chrome.dark.text3", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "tertiary text", "knownFailure": true },
+    { "fg": "color.chrome.dark.text3", "bg": "color.chrome.dark.surface", "min": 4.5, "use": "tertiary text" },
     { "fg": "color.chrome.light.text1", "bg": "color.chrome.light.bg", "min": 4.5, "use": "body text" },
     { "fg": "color.chrome.light.text2", "bg": "color.chrome.light.bg", "min": 4.5, "use": "secondary text" },
     { "fg": "color.chrome.light.text3", "bg": "color.chrome.light.bg", "min": 4.5, "use": "tertiary text" },

@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "sourceSha256": "ef3403333d2275004a075e4f754e7cf89e8123eecb16214f170bc6b1f090c89b",
+  "sourceSha256": "abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e",
   "pairs": [
     {
       "fg": "color.navy.dark.text1",
@@ -159,13 +159,13 @@
     {
       "fg": "color.chrome.dark.text3",
       "bg": "color.chrome.dark.bg",
-      "fgValue": "#444444",
+      "fgValue": "#7E7E7E",
       "bgValue": "#080808",
       "use": "tertiary text",
       "min": 4.5,
-      "ratio": 2.05,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.93,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.chrome.dark.text1",
@@ -192,13 +192,13 @@
     {
       "fg": "color.chrome.dark.text3",
       "bg": "color.chrome.dark.surface",
-      "fgValue": "#444444",
+      "fgValue": "#7E7E7E",
       "bgValue": "#111111",
       "use": "tertiary text",
       "min": 4.5,
-      "ratio": 1.93,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.65,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.chrome.light.text1",

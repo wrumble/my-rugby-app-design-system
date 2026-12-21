@@ -48,7 +48,7 @@
         "border": { "$value": "#2A2A2A" },
         "text1": { "$value": "#F0F0F0" },
         "text2": { "$value": "#888888" },
-        "text3": { "$value": "#444444" }
+        "text3": { "$value": "#7E7E7E" }
       },
       "light": {
         "bg": { "$value": "{color.neutral.95}" },
