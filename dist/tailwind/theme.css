@@ -1,8 +1,8 @@
 /*
  * GENERATED FILE - DO NOT EDIT.
  * Source: my-rugby-app-design-system tokens/*.json (DTCG), built by Style Dictionary.
- * Token set version: 1.1.0
- * Source sha256: abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e
+ * Token set version: 1.2.0
+ * Source sha256: 2c6e6cc69b4e1b363e869e987d89bafb31fd9cbd05ef3298885e7a3a415a5c95
  * To change a token: edit tokens/*.json, run `npm run build`, commit dist/.
  */
 
@@ -14,6 +14,7 @@
 @theme inline {
   --color-ds-brand-rugby-blue: var(--ds-color-brand-rugby-blue);
   --color-ds-brand-rugby-gold: var(--ds-color-brand-rugby-gold);
+  --color-ds-brand-rugby-gold-text: var(--ds-color-brand-rugby-gold-text);
   --color-ds-neutral-0: var(--ds-color-neutral-0);
   --color-ds-neutral-10: var(--ds-color-neutral-10);
   --color-ds-neutral-30: var(--ds-color-neutral-30);

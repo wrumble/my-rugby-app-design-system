@@ -1,23 +1,23 @@
 {
   "name": "my-rugby-app-design-tokens",
-  "version": "1.1.0",
-  "sourceSha256": "abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e",
+  "version": "1.2.0",
+  "sourceSha256": "2c6e6cc69b4e1b363e869e987d89bafb31fd9cbd05ef3298885e7a3a415a5c95",
   "files": [
     {
       "path": "contrast-report.json",
-      "sha256": "59be740285da1e05d28b1928569eef526e72976d1aac58780ad7443824b8d57a"
+      "sha256": "0c1e6f02cc932b2a24bb19f7e1841e0a1779603c5008ed2ff67474f06aec77bd"
     },
     {
       "path": "css/tokens.css",
-      "sha256": "eed493543e795bae3bbbc5ff1afa54528293274bb200af4f6f0daa9bc717cd15"
+      "sha256": "fbcb38f673d28655347b2ab9e176ca8b07b8905ae3ff033af68d5110b3d2a25b"
     },
     {
       "path": "json/tokens.json",
-      "sha256": "f81103ab0c860772de5e1c301fe8c8890a4bc2e65bd2bae86efd5f404894d53b"
+      "sha256": "c6c1ad91d3ddcb6bdd826f6306bd2c6ae8297848af608c312c326f4a71c21e09"
     },
     {
       "path": "tailwind/theme.css",
-      "sha256": "3a93a54a73077be1312d463743e7922e7bfbc8f2fca9d9fe580ea47635f04805"
+      "sha256": "718d3dd0137772c10af10bc3d942bf8c5c695963bec6d5604fec81763db975a1"
     }
   ]
 }

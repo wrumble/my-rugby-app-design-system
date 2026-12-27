@@ -5,7 +5,14 @@
     "brand": {
       "$description": "Default (no team config) brand seeds. Source: lib/app/theme/app_colors.dart.",
       "rugbyBlue": { "$value": "#1B3A6B" },
-      "rugbyGold": { "$value": "#C8A44A" }
+      "rugbyGold": {
+        "$value": "#C8A44A",
+        "$description": "Heritage metallic gold for dark surfaces, badges (with #000000 onAccent), and decorative accents. For text or icons on light surfaces use color.brand.rugbyGoldText."
+      },
+      "rugbyGoldText": {
+        "$value": "#85671B",
+        "$description": "Accessible antique heritage gold for text and icons on light surfaces (>= 4.5:1 on #FFFFFF and #F5F5F5)."
+      }
     },
     "neutral": {
       "$description": "Neutral ramp, numbered by lightness. Source: lib/app/theme/app_colors.dart.",
@@ -20,17 +27,17 @@
     },
     "white": { "$value": "#FFFFFF" },
     "red": {
-      "500": { "$value": "#E63946" },
+      "500": { "$value": "#DC2B3A" },
       "600": { "$value": "#C4212E" }
     },
     "green": {
-      "500": { "$value": "#4CAF50" }
+      "500": { "$value": "#2E8533" }
     },
     "amber": {
-      "500": { "$value": "#FFB74D" }
+      "500": { "$value": "#A86500" }
     },
     "orange": {
-      "600": { "$value": "#E8590C", "$description": "Missed-kick timeline pips." }
+      "600": { "$value": "#C84A06", "$description": "Missed-kick timeline pips." }
     },
     "blue": {
       "500": { "$value": "#1565C0" }
@@ -69,7 +76,7 @@
         "border": { "$value": "#3A3A5C" },
         "text1": { "$value": "#E0E0F0" },
         "text2": { "$value": "#8888AA" },
-        "text3": { "$value": "#556677" }
+        "text3": { "$value": "#7A8FA3" }
       },
       "light": {
         "bg": { "$value": "#F5F5F5" },
@@ -78,7 +85,7 @@
         "border": { "$value": "#D0D0D6" },
         "text1": { "$value": "#0D0D1A" },
         "text2": { "$value": "#555566" },
-        "text3": { "$value": "#8A8A99" }
+        "text3": { "$value": "#666677" }
       }
     },
     "semantic": {
@@ -97,13 +104,13 @@
       "onLive": { "$value": "#FFFFFF" },
       "success": { "$value": "#2E7D32" },
       "onSuccess": { "$value": "#FFFFFF" },
-      "warning": { "$value": "#F57F17" },
-      "onWarning": { "$value": "#000000" },
+      "warning": { "$value": "#B45309" },
+      "onWarning": { "$value": "#FFFFFF" },
       "accent": { "$value": "{color.brand.rugbyGold}" },
       "onAccent": { "$value": "#000000" }
     },
     "focus": {
-      "ring": { "$value": "#5B9FFF" },
+      "ring": { "$value": "#3380FF" },
       "ringHighContrast": { "$value": "{color.white}" }
     },
     "entrance": {

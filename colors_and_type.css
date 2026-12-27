@@ -42,8 +42,9 @@
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * BRAND & NEUTRAL SCALE (mirrored from tokens/color.json)
    * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-  --color-rugby-blue:  #1B3A6B;
-  --color-rugby-gold:  #C8A44A;
+  --color-rugby-blue:      #1B3A6B;
+  --color-rugby-gold:      #C8A44A;
+  --color-rugby-gold-text: #85671B;  /* antique heritage gold for light surfaces (>= 4.5:1 on white/#F5F5F5) */
 
   --color-neutral-100: #FFFFFF;
   --color-neutral-95:  #F5F5F5;
@@ -90,12 +91,12 @@
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * SEMANTIC STATUS & ACCENT COLOURS (mirrored from tokens/color.json)
    * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-  --color-red-500:         #E63946;
+  --color-red-500:         #DC2B3A;  /* 4.71:1 on white */
   --color-red-500-navy:    #FF6B78;  /* 6.2:1 on navy surface */
   --color-red-600:         #C4212E;  /* 5.82:1 on white */
-  --color-green-500:       #4CAF50;
-  --color-amber-500:       #FFB74D;
-  --color-orange-600:      #E8590C;  /* missed-kick timeline pips */
+  --color-green-500:       #2E8533;  /* 4.64:1 on white */
+  --color-amber-500:       #A86500;  /* 4.63:1 on white */
+  --color-orange-600:      #C84A06;  /* 4.73:1 on white; missed-kick timeline pips */
   --color-blue-500:        #1565C0;  /* informational accent */
   --color-white:           #FFFFFF;
 
@@ -105,8 +106,8 @@
   --color-on-success:      #FFFFFF;
   --color-success-surface: #0D2B0E;
   --color-error-surface:   #2B0A0A;
-  --color-warning:         #F57F17;  /* 7.93:1 with black; fails AA on white without dark text */
-  --color-on-warning:      #000000;
+  --color-warning:         #B45309;  /* 5.02:1 with white and on white */
+  --color-on-warning:      #FFFFFF;
   --color-warning-surface: #2B1D00;
   --color-neutral-label:   #737373;  /* 4.74:1 on white */
 
@@ -119,7 +120,7 @@
   --navy-border:           #3A3A5C;
   --navy-text-1:           #E0E0F0;  /* 13.06:1 on navy-surface */
   --navy-text-2:           #8888AA;  /*  4.99:1 on navy-surface */
-  --navy-text-3:           #556677;  /*  2.88:1 on navy-surface (non-essential/disabled only) */
+  --navy-text-3:           #7A8FA3;  /*  5.10:1 on navy-surface, 5.76:1 on navy-bg */
   --navy-highlight:        #FF6B78;
 
   --navy-bg-light:               #F5F5F5;
@@ -128,7 +129,7 @@
   --navy-border-light:           #D0D0D6;
   --navy-text-1-light:           #0D0D1A;
   --navy-text-2-light:           #555566;
-  --navy-text-3-light:           #8A8A99;  /* 3.4:1 on white (non-essential/disabled only) */
+  --navy-text-3-light:           #666677;  /* 5.16:1 on navy-bg-light, 5.62:1 on white */
 
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * TV SUBSET DIFFERENCES (mirrored from tokens/tv.json; preserves design-drift)
@@ -136,22 +137,30 @@
   --tv-text-primary: #F2F2F2;
   --tv-text-muted:   #8A8A8A;
   --tv-live:         #FF6B78;
+  --tv-success:      #4CAF50;
   --tv-warning:      #E07B00;
   --tv-accent:       #4A7FD4;
 
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * LEGACY FLUTTER COMPATIBILITY (preserves rugby-ci design-drift until Wave 2/3)
-   * Values formerly in the removed first :root block still referenced by
-   * my-rugby-app/lib/core/design/tokens/generated/app_colors.g.dart.
+   * Values formerly in the removed first :root block or pre-AA tokens still
+   * referenced by my-rugby-app/lib/core/design/tokens/ until PR-APP-5 syncs.
    * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-  --legacy-flutter-surface-1:  #0F0F0F;
-  --legacy-flutter-surface-2:  #161616;
-  --legacy-flutter-border:     #1E1E1E;
-  --legacy-flutter-text-3:     #5A5A5A;
-  --legacy-flutter-hc-surface: #0A0A0A;
-  --legacy-flutter-hc-border:  #444444;
-  --legacy-flutter-hc-text-2:  #DDDDDD;
-  --legacy-flutter-hc-text-3:  #AAAAAA;
+  --legacy-flutter-surface-1:        #0F0F0F;
+  --legacy-flutter-surface-2:        #161616;
+  --legacy-flutter-border:           #1E1E1E;
+  --legacy-flutter-text-3:           #5A5A5A;
+  --legacy-flutter-hc-surface:       #0A0A0A;
+  --legacy-flutter-hc-border:        #444444;
+  --legacy-flutter-hc-text-2:        #DDDDDD;
+  --legacy-flutter-hc-text-3:        #AAAAAA;
+  --legacy-flutter-navy-text-3:      #556677;
+  --legacy-flutter-navy-text-3-light:#8A8A99;
+  --legacy-flutter-focus-ring:       #5B9FFF;
+  --legacy-flutter-warning:          #F57F17;
+  --legacy-flutter-red-500:          #E63946;
+  --legacy-flutter-amber-500:        #FFB74D;
+  --legacy-flutter-orange-600:       #E8590C;
 
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * LEGACY ALIASES
@@ -168,7 +177,7 @@
   --color-navy-600:            var(--navy-border);
   --color-navy-text-primary:   var(--navy-text-1);
   --color-navy-text-secondary: var(--navy-text-2);
-  --color-navy-text-muted:     #7A8FA3;
+  --color-navy-text-muted:     var(--navy-text-3);
 
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * TYPOGRAPHY (RWC 2027 non-Latin fallbacks mirrored from tokens/font.json)
@@ -245,8 +254,8 @@
   /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    * ACCESSIBILITY & HIGH-CONTRAST BASE VALUES
    * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-  /* Focus ring passes 3:1 on dark (#080808 7.48:1, #0D0D1A 7.2:1); fails 3:1 on white (2.67:1). */
-  --focus-ring-color:  #5B9FFF;
+  /* Focus ring passes >= 3:1 on light (#FFFFFF, #F5F5F5) and dark (#0D0D1A, #1A1A2E, #080808). */
+  --focus-ring-color:  #3380FF;
   --focus-ring-width:  3px;
   --focus-ring-offset: 2px;
 
@@ -264,9 +273,9 @@
   --hc-vote-stream-away: #FFAB40;
 
   /* Colorblind-safe semantic aliases (always pair colour with label + icon). */
-  --color-cb-live:    #E63946;
+  --color-cb-live:    #DC2B3A;
   --color-cb-success: #2E7D32;
-  --color-cb-warning: #F57F17;
+  --color-cb-warning: #B45309;
 }
 
 /* ── Global dark defaults ────────────────────────────────────────────────── */

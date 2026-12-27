@@ -1,6 +1,6 @@
 {
   "tv": {
-    "$description": "10-foot (TV) subset. Dimensions: lib/core/tv/tv_dimensions.dart and tvOS DesignTokens.swift (identical where both define a value). Colours: tvOS DesignTokens.swift as shipped; four of them differ from the phone palette and are kept as literals until a reconciliation decision.",
+    "$description": "10-foot (TV) subset. Dimensions: lib/core/tv/tv_dimensions.dart and tvOS DesignTokens.swift (identical where both define a value). Colours: tvOS DesignTokens.swift as shipped; five of them differ from the phone palette and are kept as literals until a reconciliation decision.",
     "color": {
       "$type": "color",
       "bg": { "$value": "{color.chrome.dark.bg}" },
@@ -11,8 +11,8 @@
       "textPrimary": { "$value": "#F2F2F2", "$description": "tvOS-only literal. Phone chrome text1 is #F0F0F0." },
       "textMuted": { "$value": "#8A8A8A", "$description": "tvOS-only literal. Phone chrome text2 is #888888." },
       "live": { "$value": "#FF6B78", "$description": "tvOS-only literal. Phone status.live is #D32F2F." },
-      "success": { "$value": "{color.green.500}" },
-      "warning": { "$value": "#E07B00", "$description": "tvOS-only literal. Phone status.warning is #F57F17." },
+      "success": { "$value": "#4CAF50", "$description": "tvOS-only literal for dark 10-foot surfaces. Phone color.green.500 is #2E8533." },
+      "warning": { "$value": "#E07B00", "$description": "tvOS-only literal. Phone status.warning is #B45309." },
       "accent": { "$value": "#4A7FD4", "$description": "Fallback accent. The Swift source is Color(red: 0.29, green: 0.50, blue: 0.83), within 1/255 of this hex." }
     },
     "font": {

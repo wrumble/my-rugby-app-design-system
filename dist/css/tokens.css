@@ -1,8 +1,8 @@
 /*
  * GENERATED FILE - DO NOT EDIT.
  * Source: my-rugby-app-design-system tokens/*.json (DTCG), built by Style Dictionary.
- * Token set version: 1.1.0
- * Source sha256: abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e
+ * Token set version: 1.2.0
+ * Source sha256: 2c6e6cc69b4e1b363e869e987d89bafb31fd9cbd05ef3298885e7a3a415a5c95
  * To change a token: edit tokens/*.json, run `npm run build`, commit dist/.
  */
 
@@ -10,6 +10,7 @@
 :root {
   --ds-color-brand-rugby-blue: #1B3A6B;
   --ds-color-brand-rugby-gold: #C8A44A;
+  --ds-color-brand-rugby-gold-text: #85671B;
   --ds-color-neutral-0: #000000;
   --ds-color-neutral-10: #1A1A1A;
   --ds-color-neutral-30: #4D4D4D;
@@ -19,11 +20,11 @@
   --ds-color-neutral-95: #F5F5F5;
   --ds-color-neutral-100: #FFFFFF;
   --ds-color-white: #FFFFFF;
-  --ds-color-red-500: #E63946;
+  --ds-color-red-500: #DC2B3A;
   --ds-color-red-600: #C4212E;
-  --ds-color-green-500: #4CAF50;
-  --ds-color-amber-500: #FFB74D;
-  --ds-color-orange-600: #E8590C;
+  --ds-color-green-500: #2E8533;
+  --ds-color-amber-500: #A86500;
+  --ds-color-orange-600: #C84A06;
   --ds-color-blue-500: #1565C0;
   --ds-color-neutral-label: #737373;
   --ds-color-chrome-dark-bg: #080808;
@@ -46,30 +47,30 @@
   --ds-color-navy-dark-border: #3A3A5C;
   --ds-color-navy-dark-text1: #E0E0F0;
   --ds-color-navy-dark-text2: #8888AA;
-  --ds-color-navy-dark-text3: #556677;
+  --ds-color-navy-dark-text3: #7A8FA3;
   --ds-color-navy-light-bg: #F5F5F5;
   --ds-color-navy-light-surface: #FFFFFF;
   --ds-color-navy-light-surface-elevated: #E8E8EC;
   --ds-color-navy-light-border: #D0D0D6;
   --ds-color-navy-light-text1: #0D0D1A;
   --ds-color-navy-light-text2: #555566;
-  --ds-color-navy-light-text3: #8A8A99;
-  --ds-color-semantic-accent: #E63946;
-  --ds-color-semantic-success: #4CAF50;
+  --ds-color-navy-light-text3: #666677;
+  --ds-color-semantic-accent: #DC2B3A;
+  --ds-color-semantic-success: #2E8533;
   --ds-color-semantic-success-surface: #0D2B0E;
-  --ds-color-semantic-warning: #FFB74D;
+  --ds-color-semantic-warning: #A86500;
   --ds-color-semantic-warning-surface: #2B1D00;
-  --ds-color-semantic-error: #E63946;
+  --ds-color-semantic-error: #DC2B3A;
   --ds-color-semantic-error-surface: #2B0A0A;
   --ds-color-status-live: #D32F2F;
   --ds-color-status-on-live: #FFFFFF;
   --ds-color-status-success: #2E7D32;
   --ds-color-status-on-success: #FFFFFF;
-  --ds-color-status-warning: #F57F17;
-  --ds-color-status-on-warning: #000000;
+  --ds-color-status-warning: #B45309;
+  --ds-color-status-on-warning: #FFFFFF;
   --ds-color-status-accent: #C8A44A;
   --ds-color-status-on-accent: #000000;
-  --ds-color-focus-ring: #5B9FFF;
+  --ds-color-focus-ring: #3380FF;
   --ds-color-focus-ring-high-contrast: #FFFFFF;
   --ds-color-entrance-confetti-gold: #FFD166;
   --ds-color-entrance-confetti-pink: #EF476F;
@@ -87,18 +88,18 @@
   --ds-color-match-hub-fab-surface-deep: #17172A;
   --ds-color-match-hub-yellow-card: #E0A500;
   --ds-color-match-hub-dark-orb-gradient-start: #1A1A2E;
-  --ds-color-match-hub-dark-orb-gradient-end: #E63946;
-  --ds-color-match-hub-dark-orb-border: #E63946;
+  --ds-color-match-hub-dark-orb-gradient-end: #DC2B3A;
+  --ds-color-match-hub-dark-orb-border: #DC2B3A;
   --ds-color-match-hub-dark-score-background: #1A1A2E;
   --ds-color-match-hub-dark-score-text: #E0E0F0;
-  --ds-color-match-hub-dark-live-indicator: #E63946;
+  --ds-color-match-hub-dark-live-indicator: #DC2B3A;
   --ds-color-match-hub-dark-tab-bar-surface: #111111;
   --ds-color-match-hub-light-orb-gradient-start: #2C2C4A;
   --ds-color-match-hub-light-orb-gradient-end: #C4212E;
   --ds-color-match-hub-light-orb-border: #C4212E;
   --ds-color-match-hub-light-score-background: #F5F5F5;
   --ds-color-match-hub-light-score-text: #0D0D1A;
-  --ds-color-match-hub-light-live-indicator: #E63946;
+  --ds-color-match-hub-light-live-indicator: #DC2B3A;
   --ds-color-match-hub-light-tab-bar-surface: #FFFFFF;
   --ds-color-fan-zone-dark-vote-stream-home: #5BB0FF;
   --ds-color-fan-zone-dark-vote-stream-away: #FF7B7B;

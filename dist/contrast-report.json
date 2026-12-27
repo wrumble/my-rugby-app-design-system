@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "sourceSha256": "abcf2027b70fc8e74205d46554f62d7654a233a17245570e330d2b67ca455c1e",
+  "version": "1.2.0",
+  "sourceSha256": "2c6e6cc69b4e1b363e869e987d89bafb31fd9cbd05ef3298885e7a3a415a5c95",
   "pairs": [
     {
       "fg": "color.navy.dark.text1",
@@ -27,13 +27,13 @@
     {
       "fg": "color.navy.dark.text3",
       "bg": "color.navy.dark.bg",
-      "fgValue": "#556677",
+      "fgValue": "#7A8FA3",
       "bgValue": "#0D0D1A",
       "use": "muted text",
       "min": 4.5,
-      "ratio": 3.26,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.76,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.navy.dark.text1",
@@ -60,13 +60,13 @@
     {
       "fg": "color.navy.dark.text3",
       "bg": "color.navy.dark.surface",
-      "fgValue": "#556677",
+      "fgValue": "#7A8FA3",
       "bgValue": "#1A1A2E",
       "use": "muted text",
       "min": 4.5,
-      "ratio": 2.88,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.1,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.navy.light.text1",
@@ -93,13 +93,13 @@
     {
       "fg": "color.navy.light.text3",
       "bg": "color.navy.light.bg",
-      "fgValue": "#8A8A99",
+      "fgValue": "#666677",
       "bgValue": "#F5F5F5",
       "use": "muted text",
       "min": 4.5,
-      "ratio": 3.11,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.16,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.navy.light.text1",
@@ -126,13 +126,13 @@
     {
       "fg": "color.navy.light.text3",
       "bg": "color.navy.light.surface",
-      "fgValue": "#8A8A99",
+      "fgValue": "#666677",
       "bgValue": "#FFFFFF",
       "use": "muted text",
       "min": 4.5,
-      "ratio": 3.4,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.62,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.chrome.dark.text1",
@@ -291,11 +291,11 @@
     {
       "fg": "color.status.onWarning",
       "bg": "color.status.warning",
-      "fgValue": "#000000",
-      "bgValue": "#F57F17",
+      "fgValue": "#FFFFFF",
+      "bgValue": "#B45309",
       "use": "badge label",
       "min": 4.5,
-      "ratio": 7.93,
+      "ratio": 5.02,
       "pass": true,
       "knownFailure": false
     },
@@ -322,15 +322,48 @@
       "knownFailure": false
     },
     {
-      "fg": "color.brand.rugbyGold",
+      "fg": "color.brand.rugbyGoldText",
       "bg": "color.navy.light.surface",
-      "fgValue": "#C8A44A",
+      "fgValue": "#85671B",
       "bgValue": "#FFFFFF",
-      "use": "text or icon on white",
+      "use": "gold text or icon on white",
       "min": 4.5,
-      "ratio": 2.36,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.31,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.brand.rugbyGoldText",
+      "bg": "color.navy.light.bg",
+      "fgValue": "#85671B",
+      "bgValue": "#F5F5F5",
+      "use": "gold text or icon on light bg",
+      "min": 4.5,
+      "ratio": 4.87,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.brand.rugbyGold",
+      "bg": "color.navy.dark.bg",
+      "fgValue": "#C8A44A",
+      "bgValue": "#0D0D1A",
+      "use": "gold accent on dark navy",
+      "min": 4.5,
+      "ratio": 8.13,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.brand.rugbyGold",
+      "bg": "color.navy.dark.surface",
+      "fgValue": "#C8A44A",
+      "bgValue": "#1A1A2E",
+      "use": "gold accent on dark navy surface",
+      "min": 4.5,
+      "ratio": 7.2,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.status.live",
@@ -357,24 +390,24 @@
     {
       "fg": "color.status.warning",
       "bg": "color.navy.light.surface",
-      "fgValue": "#F57F17",
+      "fgValue": "#B45309",
       "bgValue": "#FFFFFF",
       "use": "text or icon on white",
       "min": 4.5,
-      "ratio": 2.64,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 5.02,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.red.500",
       "bg": "color.navy.light.surface",
-      "fgValue": "#E63946",
+      "fgValue": "#DC2B3A",
       "bgValue": "#FFFFFF",
       "use": "text or icon on white",
       "min": 4.5,
-      "ratio": 4.16,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.71,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.red.600",
@@ -390,35 +423,35 @@
     {
       "fg": "color.green.500",
       "bg": "color.navy.light.surface",
-      "fgValue": "#4CAF50",
+      "fgValue": "#2E8533",
       "bgValue": "#FFFFFF",
       "use": "text or icon on white",
       "min": 4.5,
-      "ratio": 2.77,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.64,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.amber.500",
       "bg": "color.navy.light.surface",
-      "fgValue": "#FFB74D",
+      "fgValue": "#A86500",
       "bgValue": "#FFFFFF",
       "use": "text or icon on white",
       "min": 4.5,
-      "ratio": 1.73,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.63,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.orange.600",
       "bg": "color.navy.light.surface",
-      "fgValue": "#E8590C",
+      "fgValue": "#C84A06",
       "bgValue": "#FFFFFF",
       "use": "text or icon on white",
       "min": 4.5,
-      "ratio": 3.58,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 4.73,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.blue.500",
@@ -445,33 +478,55 @@
     {
       "fg": "color.focus.ring",
       "bg": "color.navy.light.surface",
-      "fgValue": "#5B9FFF",
+      "fgValue": "#3380FF",
       "bgValue": "#FFFFFF",
       "use": "focus ring on white",
       "min": 3,
-      "ratio": 2.67,
-      "pass": false,
-      "knownFailure": true
+      "ratio": 3.7,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.focus.ring",
+      "bg": "color.navy.light.bg",
+      "fgValue": "#3380FF",
+      "bgValue": "#F5F5F5",
+      "use": "focus ring on light bg",
+      "min": 3,
+      "ratio": 3.39,
+      "pass": true,
+      "knownFailure": false
     },
     {
       "fg": "color.focus.ring",
       "bg": "color.navy.dark.bg",
-      "fgValue": "#5B9FFF",
+      "fgValue": "#3380FF",
       "bgValue": "#0D0D1A",
       "use": "focus ring on navy",
       "min": 3,
-      "ratio": 7.2,
+      "ratio": 5.2,
+      "pass": true,
+      "knownFailure": false
+    },
+    {
+      "fg": "color.focus.ring",
+      "bg": "color.navy.dark.surface",
+      "fgValue": "#3380FF",
+      "bgValue": "#1A1A2E",
+      "use": "focus ring on navy surface",
+      "min": 3,
+      "ratio": 4.6,
       "pass": true,
       "knownFailure": false
     },
     {
       "fg": "color.focus.ring",
       "bg": "color.chrome.dark.bg",
-      "fgValue": "#5B9FFF",
+      "fgValue": "#3380FF",
       "bgValue": "#080808",
       "use": "focus ring on dark chrome",
       "min": 3,
-      "ratio": 7.48,
+      "ratio": 5.4,
       "pass": true,
       "knownFailure": false
     },
